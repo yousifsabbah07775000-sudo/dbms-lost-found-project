@@ -8,7 +8,6 @@ import java.util.List;
 
 @Entity
 @Table(name = "users")
-@Check(constraints = "claim_count >= 0")
 public class User {
 
     @Id
